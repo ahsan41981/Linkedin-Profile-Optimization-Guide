@@ -1,6 +1,5 @@
 <div align="center">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  <img src="https://img.shields.io/badge/PDF-Guide-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDF Guide Badge"/>
   <h1>📘 The Ultimate LinkedIn Setup Guide</h1>
   <p><b>A comprehensive 15-step PDF guide to optimize your professional profile, build your personal brand, and attract the right opportunities.</b></p>
 </div>
